@@ -1,46 +1,6 @@
 {
   "published": [
     {
-      "slug": "home-a-unique-horror-adventure",
-      "date": "2026-10-28"
-    },
-    {
-      "slug": "no-mans-sky",
-      "date": "2026-10-28"
-    },
-    {
-      "slug": "a-plague-tale-innocence",
-      "date": "2026-10-28"
-    },
-    {
-      "slug": "bloodstained-ritual-of-the-night",
-      "date": "2026-10-28"
-    },
-    {
-      "slug": "a-plague-tale-requiem",
-      "date": "2026-10-28"
-    },
-    {
-      "slug": "hexologic",
-      "date": "2026-10-30"
-    },
-    {
-      "slug": "resident-evil-hd-remaster",
-      "date": "2026-10-30"
-    },
-    {
-      "slug": "resident-evil-0-hd-remaster",
-      "date": "2026-10-30"
-    },
-    {
-      "slug": "resident-evil-4-2005",
-      "date": "2026-10-30"
-    },
-    {
-      "slug": "slay-the-princess-the-pristine-cut",
-      "date": "2026-10-30"
-    },
-    {
       "slug": "lords-of-the-fallen",
       "date": "2026-11-02"
     },
@@ -279,10 +239,28 @@
     {
       "slug": "enter-the-gungeon",
       "date": "2026-11-27"
+    },
+    {
+      "slug": "darkest-dungeon-ii",
+      "date": "2026-11-30"
+    },
+    {
+      "slug": "disco-elysium-the-final-cut",
+      "date": "2026-11-30"
+    },
+    {
+      "slug": "lego-star-wars-the-skywalker-saga",
+      "date": "2026-11-30"
+    },
+    {
+      "slug": "what-remains-of-edith-finch",
+      "date": "2026-11-30"
+    },
+    {
+      "slug": "mad-max",
+      "date": "2026-11-30"
     }
   ],
-  "free_dates": [
-    "2026-10-30"
-  ],
+  "free_dates": [],
   "post_count": 0
 }
