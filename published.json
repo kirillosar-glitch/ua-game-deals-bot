@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "slug": "lords-of-the-fallen",
-      "date": "2026-11-02"
-    },
-    {
-      "slug": "the-invincible",
-      "date": "2026-11-02"
-    },
-    {
-      "slug": "owlboy",
-      "date": "2026-11-02"
-    },
-    {
-      "slug": "the-thaumaturge",
-      "date": "2026-11-02"
-    },
-    {
-      "slug": "borderlands-3",
-      "date": "2026-11-02"
-    },
-    {
       "slug": "age-of-wonders-4",
       "date": "2026-11-04"
     },
@@ -259,6 +239,26 @@
     {
       "slug": "mad-max",
       "date": "2026-11-30"
+    },
+    {
+      "slug": "sid-meiers-civilization-vi",
+      "date": "2026-12-03"
+    },
+    {
+      "slug": "metro-exodus",
+      "date": "2026-12-03"
+    },
+    {
+      "slug": "fallout-76",
+      "date": "2026-12-03"
+    },
+    {
+      "slug": "star-trucker",
+      "date": "2026-12-03"
+    },
+    {
+      "slug": "darkest-dungeon",
+      "date": "2026-12-03"
     }
   ],
   "free_dates": [],
