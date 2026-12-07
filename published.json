@@ -1,46 +1,6 @@
 {
   "published": [
     {
-      "slug": "age-of-wonders-4",
-      "date": "2026-11-04"
-    },
-    {
-      "slug": "everspace-2",
-      "date": "2026-11-04"
-    },
-    {
-      "slug": "inscryption",
-      "date": "2026-11-04"
-    },
-    {
-      "slug": "everspace",
-      "date": "2026-11-04"
-    },
-    {
-      "slug": "frostpunk",
-      "date": "2026-11-04"
-    },
-    {
-      "slug": "payday-3",
-      "date": "2026-11-06"
-    },
-    {
-      "slug": "spiritfarer-farewell-edition",
-      "date": "2026-11-06"
-    },
-    {
-      "slug": "dying-light-2-stay-human-reloaded-edition",
-      "date": "2026-11-06"
-    },
-    {
-      "slug": "teenage-mutant-ninja-turtles-shredders-revenge",
-      "date": "2026-11-06"
-    },
-    {
-      "slug": "for-the-king",
-      "date": "2026-11-06"
-    },
-    {
       "slug": "tiny-tinas-wonderlands",
       "date": "2026-11-09"
     },
@@ -279,6 +239,26 @@
     {
       "slug": "monster-hunter-world",
       "date": "2026-12-04"
+    },
+    {
+      "slug": "red-dead-redemption",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "resident-evil-village",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "resident-evil-7-biohazard",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "dredge",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "dragons-dogma-dark-arisen",
+      "date": "2026-12-07"
     }
   ],
   "free_dates": [],
