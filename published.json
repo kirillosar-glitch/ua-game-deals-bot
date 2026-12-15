@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "slug": "the-elder-scrolls-v-skyrim-special-edition",
-      "date": "2026-11-13"
-    },
-    {
-      "slug": "far-cry-4",
-      "date": "2026-11-13"
-    },
-    {
-      "slug": "hearts-of-iron-iv",
-      "date": "2026-11-13"
-    },
-    {
-      "slug": "cloudpunk",
-      "date": "2026-11-13"
-    },
-    {
-      "slug": "borderlands-the-pre-sequel",
-      "date": "2026-11-13"
-    },
-    {
       "slug": "kingdom-come-deliverance-ii",
       "date": "2026-11-16"
     },
@@ -259,6 +239,26 @@
     {
       "slug": "lords-of-the-fallen",
       "date": "2026-12-12"
+    },
+    {
+      "slug": "assassins-creed-valhalla",
+      "date": "2026-12-15"
+    },
+    {
+      "slug": "assassins-creed-odyssey",
+      "date": "2026-12-15"
+    },
+    {
+      "slug": "dead-by-daylight",
+      "date": "2026-12-15"
+    },
+    {
+      "slug": "assassins-creed-shadows",
+      "date": "2026-12-15"
+    },
+    {
+      "slug": "icarus",
+      "date": "2026-12-15"
     }
   ],
   "free_dates": [
