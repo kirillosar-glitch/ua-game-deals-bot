@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "slug": "kingdom-come-deliverance-ii",
-      "date": "2026-11-16"
-    },
-    {
-      "slug": "persona-3-reload",
-      "date": "2026-11-16"
-    },
-    {
-      "slug": "kingdom-come-deliverance",
-      "date": "2026-11-16"
-    },
-    {
-      "slug": "sifu",
-      "date": "2026-11-16"
-    },
-    {
-      "slug": "persona-5-royal",
-      "date": "2026-11-16"
-    },
-    {
       "slug": "last-train-home",
       "date": "2026-11-18"
     },
@@ -279,6 +259,26 @@
     {
       "slug": "a-little-to-the-left",
       "date": "2026-12-16"
+    },
+    {
+      "slug": "my-time-at-sandrock",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "ready-or-not",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "borderlands-4",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "ratchet-and-clank-rift-apart",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "days-gone",
+      "date": "2026-12-18"
     }
   ],
   "free_dates": [
