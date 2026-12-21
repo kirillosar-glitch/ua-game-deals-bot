@@ -1,46 +1,6 @@
 {
   "published": [
     {
-      "slug": "last-train-home",
-      "date": "2026-11-18"
-    },
-    {
-      "slug": "dungeons-of-hinterberg",
-      "date": "2026-11-18"
-    },
-    {
-      "slug": "yakuza-like-a-dragon",
-      "date": "2026-11-18"
-    },
-    {
-      "slug": "hitman-world-of-assassination",
-      "date": "2026-11-18"
-    },
-    {
-      "slug": "nioh-complete-edition",
-      "date": "2026-11-18"
-    },
-    {
-      "slug": "god-of-war",
-      "date": "2026-11-20"
-    },
-    {
-      "slug": "marvels-spider-man-remastered",
-      "date": "2026-11-20"
-    },
-    {
-      "slug": "uncharted-legacy-of-thieves-collection",
-      "date": "2026-11-20"
-    },
-    {
-      "slug": "marvels-spider-man-miles-morales",
-      "date": "2026-11-20"
-    },
-    {
-      "slug": "final-fantasy-vii-remake-intergrade",
-      "date": "2026-11-20"
-    },
-    {
       "slug": "red-dead-redemption-2",
       "date": "2026-11-23"
     },
@@ -279,6 +239,26 @@
     {
       "slug": "days-gone",
       "date": "2026-12-18"
+    },
+    {
+      "slug": "graveyard-keeper",
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "bunnyhop",
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "devil-may-cry-5-and-vergil",
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "kingdom-come-deliverance-ii",
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "monster-hunter-rise",
+      "date": "2026-12-21"
     }
   ],
   "free_dates": [
