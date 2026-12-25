@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "slug": "red-dead-redemption-2",
-      "date": "2026-11-23"
-    },
-    {
-      "slug": "detroit-become-human",
-      "date": "2026-11-23"
-    },
-    {
-      "slug": "hell-is-us",
-      "date": "2026-11-23"
-    },
-    {
-      "slug": "risk-of-rain-2",
-      "date": "2026-11-23"
-    },
-    {
-      "slug": "hogwarts-legacy",
-      "date": "2026-11-23"
-    },
-    {
       "slug": "warhammer-40000-space-marine-2",
       "date": "2026-11-25"
     },
@@ -279,6 +259,26 @@
     {
       "slug": "god-of-war",
       "date": "2026-12-23"
+    },
+    {
+      "slug": "hell-is-us",
+      "date": "2026-12-25"
+    },
+    {
+      "slug": "seven-enhanced-edition",
+      "date": "2026-12-25"
+    },
+    {
+      "slug": "zombie-army-4-dead-war",
+      "date": "2026-12-25"
+    },
+    {
+      "slug": "warhammer-chaosbane",
+      "date": "2026-12-25"
+    },
+    {
+      "slug": "war-hospital",
+      "date": "2026-12-25"
     }
   ],
   "free_dates": [
