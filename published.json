@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "slug": "darkest-dungeon-ii",
-      "date": "2026-11-30"
-    },
-    {
-      "slug": "disco-elysium-the-final-cut",
-      "date": "2026-11-30"
-    },
-    {
-      "slug": "lego-star-wars-the-skywalker-saga",
-      "date": "2026-11-30"
-    },
-    {
-      "slug": "what-remains-of-edith-finch",
-      "date": "2026-11-30"
-    },
-    {
-      "slug": "mad-max",
-      "date": "2026-11-30"
-    },
-    {
       "slug": "sid-meiers-civilization-vi",
       "date": "2026-12-03"
     },
@@ -279,6 +259,26 @@
     {
       "slug": "stellaris",
       "date": "2026-12-30"
+    },
+    {
+      "slug": "disco-elysium-the-final-cut",
+      "date": "2027-01-01"
+    },
+    {
+      "slug": "red-dead-redemption-2",
+      "date": "2027-01-01"
+    },
+    {
+      "slug": "silent-hill-f",
+      "date": "2027-01-01"
+    },
+    {
+      "slug": "everspace-2",
+      "date": "2027-01-01"
+    },
+    {
+      "slug": "cyberpunk-2077",
+      "date": "2027-01-01"
     }
   ],
   "free_dates": [
